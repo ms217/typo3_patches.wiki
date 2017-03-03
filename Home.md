@@ -1,4 +1,4 @@
-Welcome to the typo3_patches wiki!
+
 
 # How to apply the patches to your TYPO3 Installation:
 <br>
